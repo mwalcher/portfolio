@@ -102,7 +102,6 @@ onMounted(() => {
       @onChange="(e: Event) => onChange(formField.name, e)"
     />
 
-    <!-- Honeypot -->
     <input
       type="text"
       name="website"
