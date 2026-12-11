@@ -11,3 +11,10 @@ export interface IsFormField {
   type: FormFieldType;
   validation?: ValidationRuleCollection;
 }
+
+export type Recaptcha = {
+  ready: (cb: () => void) => void;
+  render: (el: HTMLElement, options: { sitekey: string }) => number;
+  getResponse: (widgetId?: number) => string;
+  reset: (widgetId?: number) => void;
+};
